@@ -1,8 +1,6 @@
 
 # ============================================================
-# RAINFALL PREDICTION USING LOGISTIC REGRESSION
-# Complete Machine Learning Project
-# ============================================================
+# RAINFALL PREDICTION USING LOGISTIC REGRESSION ============================================================
 
 import pandas as pd
 import numpy as np
